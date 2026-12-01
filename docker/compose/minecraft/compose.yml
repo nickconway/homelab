@@ -42,7 +42,7 @@ services:
         - -use-proxy-protocol
 
   mc-proxy:
-    image: itzg/mc-proxy:2026.11.2@sha256:22ef1ffdf59ee18ef5555b828759b58dbf92e3365eac8fa0e257ff3c35c377ee
+    image: itzg/mc-proxy:2026.11.3@sha256:700fe383447d77918aca51cb04d0fdcf90846e68e68cc3448c3444577b525504
     environment:
       BUNGEE_JAR_REVISION: "1"
       CFG_MOTD: Powered by Docker

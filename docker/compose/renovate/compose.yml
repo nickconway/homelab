@@ -1,6 +1,6 @@
 services:
     renovate:
-        image: renovate/renovate:44.14.8@sha256:43763936f1e283def2a9707dc0f459c64c1d9e285d8a2aa30c1678975f0c1bba
+        image: renovate/renovate:45.15.5@sha256:9a7e75019fd625f3648c12a22e0929c855af54798a61e8623f6612b9680fc1d0
         environment:
           - LOG_LEVEL=debug
           - RENOVATE_CONFIG_FILE=/config.js

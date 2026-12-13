@@ -6,7 +6,7 @@ networks:
 
 services:
     tranga-api:
-      image: glax/tranga-api:latest@sha256:ea218ed8e447afbacbeca64480612917e6e1233c75bebbedb1da595272832ffd
+      image: glax/tranga-api:latest@sha256:4df8924946f8e8b6f7a7cc608be76ba475c0e3a11d6435914c3de6a53fe02766
       volumes:
         - /mnt/nas/content/media/manga:/Manga
         - ./data:/usr/share/tranga-api

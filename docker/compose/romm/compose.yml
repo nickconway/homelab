@@ -39,7 +39,7 @@ services:
       - "traefik.http.services.romm.loadbalancer.server.port=8080"
 
   romm-mariadb:
-    image: mariadb:12.3.4@sha256:627879448e584e4483ca080e2278c504e222324a745185b4e313a4e9a5ae3bba
+    image: mariadb:12.3.4@sha256:1815298962068e80be7f2b3eb0e846b85f9ed893458d244285a8d47d2aa4cde3
     restart: unless-stopped
     networks:
       - romm

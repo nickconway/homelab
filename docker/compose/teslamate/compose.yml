@@ -37,7 +37,7 @@ services:
     restart: unless-stopped
 
   teslamate-postgres:
-    image: postgres:18.3-trixie@sha256:7e32e9833a6fb1c92c32552794cb6ed569d51b445a54907d35fc112ef39684db
+    image: postgres:19.0-trixie@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6
     restart: unless-stopped
     environment:
       - PUID=1000

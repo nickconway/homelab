@@ -4,7 +4,7 @@ networks:
 
 services:
   deemix:
-    image: ghcr.io/bambanah/deemix:v4.5.1@sha256:367a03f070a163fb41129b7f7717a2dbaa611eca6c767194f77bd0575b1b7e79
+    image: ghcr.io/bambanah/deemix:v5.0.2@sha256:66f169a53222ea3882d2af4701235e2299e65abfa5226b55e3ec430f7d5c4282
     networks:
       - proxy
     volumes:

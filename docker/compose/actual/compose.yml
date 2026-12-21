@@ -33,7 +33,7 @@ services:
       - actual
 
   actual-api:
-    image: jhonderson/actual-http-api:26.12.0@sha256:3136e31fe51d998d95ca682c2ed3db7826645759de77b00246b8453bb9bd66e4
+    image: jhonderson/actual-http-api:26.12.1@sha256:333e446bcae1b69d67b0f16d3d5d387fe8fb5709612dfa5b6fa8c47073792539
     networks:
       - proxy
       - actual

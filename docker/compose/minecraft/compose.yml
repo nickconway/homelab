@@ -23,7 +23,7 @@ services:
         ipv4_address: 10.0.250.2
 
   mc-router:
-    image: itzg/mc-router:1.58.6@sha256:78fa063bd2d2c42b0d8cebc07c2865cf2f0e713c8a11108a1744562d5bb8db7a
+    image: itzg/mc-router:1.58.8@sha256:86b50fb5d55d4c2386414e1a3579e96c0a3d162415c43a37317bd12357855ef4
     restart: unless-stopped
     ports:
         - "25565:25565"

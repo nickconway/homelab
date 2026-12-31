@@ -26,6 +26,11 @@ services:
       - "traefik.http.routers.roborock.rule=Host(`${SERVICE_SUBDOMAIN:-api-rr}.${SERVICES_BASE_DOMAIN}`)"
       - "traefik.http.routers.roborock.tls=true"
       - "traefik.http.services.roborock.loadbalancer.server.port=555"
+      - "traefik.tcp.routers.roborock-mosquitto.rule=HostSNI(`${SERVICE_SUBDOMAIN:-api-rr}.${SERVICES_BASE_DOMAIN}`)"
+      - "traefik.tcp.routers.roborock-mosquitto.tls=true"
+      - "traefik.tcp.routers.roborock-mosquitto.entrypoints=mqtt"
+      - "traefik.tcp.routers.roborock-mosquitto.service=roborock-mosquitto"
+      - "traefik.tcp.services.roborock-mosquitto.loadbalancer.server.port=8881"
   web:
     image: ghcr.io/donsidro/localrock-web:1.1.0@sha256:dc584c92af3b839f48d9be1c9f631bf2c109e0f5c1d71138b08bc8bb73c7883e
     networks:

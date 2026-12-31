@@ -20,7 +20,7 @@ services:
       - ryot
 
   ryot:
-    image: ghcr.io/ignisda/ryot:v10.3.8@sha256:179f153c58a52c87c2a28c7bfe21bd4a510fb387c55bf2b4fff7f08bc12c69c2
+    image: ghcr.io/ignisda/ryot:v11.1.0@sha256:e3954baab06f21e5121a8f338585d6fcc1813f495dff55a0650eaba3ad5fa8ac
     environment:
       - DATABASE_URL=postgres://ryot:${POSTGRES_PASSWORD}@ryot-postgres:5432/postgres
       - TZ=America/New_York

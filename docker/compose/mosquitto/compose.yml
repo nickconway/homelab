@@ -20,4 +20,5 @@ services:
             - "traefik.http.routers.mosquitto-websocket.middlewares=crowdsec-traefik-bouncer"
             - "traefik.http.routers.mosquitto-websocket.rule=Host(`${SERVICE_SUBDOMAIN:-mqtt}.${SERVICES_BASE_DOMAIN}`)"
             - "traefik.http.routers.mosquitto-websocket.tls=true"
+            - "traefik.http.routers.mosquitto-websocket.service=mosquitto-websocket"
             - "traefik.http.services.mosquitto-websocket.loadbalancer.server.port=9001"

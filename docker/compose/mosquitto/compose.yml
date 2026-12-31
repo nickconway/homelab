@@ -1,0 +1,23 @@
+networks:
+    proxy:
+        external: true
+
+services:
+    mosquitto:
+        image: eclipse-mosquitto:2.1.4-alpine@sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4
+        networks:
+            - proxy
+        restart: unless-stopped
+        volumes:
+            - "./data:/mosquitto/"
+        labels:
+            - "traefik.enable=true"
+            - "traefik.tcp.routers.mosquitto.rule=HostSNI(`*`)"
+            - "traefik.tcp.routers.mosquitto.tls=true"
+            - "traefik.tcp.routers.mosquitto.entrypoints=mosquitto"
+            - "traefik.tcp.routers.mosquitto.service=mosquitto"
+            - "traefik.tcp.services.mosquitto.loadbalancer.server.port=1883"
+            - "traefik.http.routers.mosquitto-websocket.middlewares=crowdsec-traefik-bouncer"
+            - "traefik.http.routers.mosquitto-websocket.rule=Host(`${SERVICE_SUBDOMAIN:-mqtt}.${SERVICES_BASE_DOMAIN}`)"
+            - "traefik.http.routers.mosquitto-websocket.tls=true"
+            - "traefik.http.services.mosquitto-websocket.loadbalancer.server.port=9001"

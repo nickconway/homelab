@@ -6,7 +6,7 @@ networks:
 
 services:
   actual:
-    image: ghcr.io/actualbudget/actual:26.4.0@sha256:b0e732e2c41b3dc468a71548e88ef76d3f0c157fc43d15fa05d14ec1c5747e1e
+    image: ghcr.io/actualbudget/actual:27.1.0@sha256:aba87f6e8ab3461654e1b634806fc46ff45358d39b27e00af8ba9a06c086ae89
     user: 1000:1000
     # environment:
     #   - PUID=1000
